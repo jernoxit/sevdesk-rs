@@ -10,7 +10,7 @@ description = "Typed client for the sevDesk REST API, shaped by measurements aga
 
 [dependencies]
 reqwest = { version = "0.13", default-features = false, features = ["json", "query", "multipart", "rustls"] }
-metrics = "0.24"
+metrics = "0.25"
 serde = { version = "1", features = ["derive"] }
 # `raw_value`: amounts are read from the source text of the JSON value, so a
 # number such as `87.49` never passes through an f64.
